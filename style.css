@@ -1,14 +1,14 @@
 /*Add your CSS here*/
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  color: black;
+}
 
+/* Headgins */
 
-
-
-
-
-
-
-
-/*No touch*/
 h1, h2, nav, .cap, footer {
   text-align: center;
 }
@@ -17,9 +17,42 @@ nav {
   padding: 1rem 0 2rem 0;
 }
 
+nav a {
+  margin: 0 1rem;
+  color: saddlebrown;
+  text-decoration: none;
+}
+
+nav a:visited {
+  color: forestgreen;
+}
+
+nav a:hover {
+  color: brown;
+}
+
+nav a:active {
+  color: bisque;
+}
+
+/* Images and Figures */
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
 figure, h2, footer {
   padding-bottom: 1rem;
 }
+
+.cap {
+  color: slategray;
+}
+
+/* Sections and Paragraphs */
 
 section {
   padding: 2rem 0;
@@ -27,4 +60,15 @@ section {
 
 p{
   margin: 0 10vw;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+footer a:hover {
+  text-decoration: none;
 }
